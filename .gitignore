@@ -1,0 +1,36 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.backup
+*.tfvars
+
+# LocalStack
+localstack-data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+test-file.txt
+output.json
+output2.json
+lambda-output.json
+terraform-lambda-output.json
+
+# Lambda packages
+*.zip
+
+# Logs
+*.log
